@@ -178,8 +178,8 @@
         const APP_VERSION = "v3.4.0 AES-GCM";
         console.log("System Version:", APP_VERSION);
 
-        const ENC_GIST_URL = "873370fa336c1b40f8a7cc5fe40b58172d0e14b9be846821103764e551f2042bca51b0dff799d2480c1abbfb9651ddde1b1ae9827637b812de4f8b2685581eb3e96b7c81f850c5f8a4accb18508f5d9769c64ab1807d95603eac0a85a4f35b8c8e379fca9fd3be33e42add00dcb487665b";
-        const LAST_BUILD_TIME = "2026/12/03 16:29:59";
+        const ENC_GIST_URL = "889ff13b3f513c7ee1a5eb80efce791b63052dcb36cd931bc053ff5a9e377a638ab40644af97d0f903cfc6acf7f31a45da5a2cf65d021b68454da702b2df4226c9f598c4757ff77599af4f97c0efe663dfe5a9da4a0ba2c6e5a1d14aa049c097d062272caf79bf7b8979c89587afba9de7";
+        const LAST_BUILD_TIME = "2026/12/03 16:54:38";
 
         const NONCE_HEX_LEN = 24; // 12 bytes
         const TAG_HEX_LEN = 32;   // 16 bytes
@@ -462,7 +462,7 @@
                         errorMsg.innerText = "エラー: サーバーが応答しません";
                         errorMsg.classList.remove('hidden');
                     }
-                }, 3000);
+                }, 10000);
 
                 imgTester.onload = async () => {
                     if (isHandled) return;
